@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Génie Anaclet</title>
+
+    <!-- Lien CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- PWA -->
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <button onclick="afficherSection('identite')">Accueil</button>
+        <button onclick="afficherSection('enseignements')">Enseignements</button>
+        <button onclick="afficherSection('documents')">Documents</button>
+        <button onclick="afficherSection('assistant')">Assistant</button>
+        <button onclick="afficherSection('dashboard')">Dashboard</button>
+    </nav>
+
+    <!-- IDENTITE -->
+    <section id="identite">
+        <h2>Identité</h2>
+        <div id="identiteDiv"></div>
+    </section>
+
+    <!-- CONNEXION / DASHBOARD -->
+    <section id="dashboard">
+        <h2>Connexion / Tableau de bord</h2>
+        <input type="text" id="nomUser" placeholder="Entre ton nom">
+        <button id="btnConnexion">Se connecter</button>
+        <button id="btnDeconnexion">Se déconnecter</button>
+        <p id="message"></p>
+    </section>
+
+    <!-- ENSEIGNEMENTS -->
+    <section id="enseignements">
+        <h2>Enseignements</h2>
+        <div id="listeEnseignements"></div>
+    </section>
+
+    <!-- DOCUMENTS -->
+    <section id="documents">
+        <h2>Documents importants</h2>
+        <ul id="listeDocs"></ul>
+    </section>
+
+    <!-- ASSISTANT MINI-IA -->
+    <section id="assistant">
+        <h2>Assistant intelligent</h2>
+        <input type="text" id="questionUser" placeholder="Pose une question">
+        <button onclick="repondre()">Demander</button>
+        <p id="reponseIA"></p>
+    </section>
+
+    <!-- Script JS -->
+    <script src="script.js"></script>
+</body>
+</html>
